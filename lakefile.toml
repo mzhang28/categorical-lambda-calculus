@@ -1,0 +1,10 @@
+name = "categorical-lambda-calculus"
+version = "0.1.0"
+defaultTargets = ["categorical-lambda-calculus"]
+
+[[lean_lib]]
+name = "CategoricalLambdaCalculus"
+
+[[lean_exe]]
+name = "categorical-lambda-calculus"
+root = "Main"
